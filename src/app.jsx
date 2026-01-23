@@ -9,6 +9,7 @@ function App() {
      - query: Stores what you are currently typing.
      - isLoading: A true/false switch to tell us if the API is busy.
   */
+
   const [gifs, setGifs] = useState([]);
   const [query, setQuery] = useState("");
   const [isLoading, setIsLoading] = useState(false);
